@@ -7,6 +7,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.3](https://github.com/schnedo/imapmaildir/compare/v0.5.2...v0.5.3)
+
+### Features
+
+
+- *(nix)* Add package option to home-manager module - ([cece52d](https://github.com/schnedo/imapmaildir/commit/cece52d374284c5da19a63dd1e2d7bd16d2b9734) (by @schnedo))
+
+### Bug Fixes
+
+
+- *(deps)* Update rust crate toml to 1.2.3 - ([ae91a3d](https://github.com/schnedo/imapmaildir/commit/ae91a3dccaeccf80a54740001646826b6177e4c7) (by @renovate[bot]))
+- *(deps)* Update rust crate clap to 4.6.10 - ([2ce6145](https://github.com/schnedo/imapmaildir/commit/2ce614524eb057a9a73407b1aec2024bbdd26ecd) (by @renovate[bot]))
+- *(deps)* Update rust crate jiff to 1.0.3 - ([0361268](https://github.com/schnedo/imapmaildir/commit/0361268f3fd19a498bf2cb4bc6cb29249a3cbf32) (by @renovate[bot]))
+- *(deps)* Update rust crate anyhow to 1.0.105 - ([8d9bfca](https://github.com/schnedo/imapmaildir/commit/8d9bfca0556c1c402c8283388a8e0c4d66b00ba3) (by @renovate[bot]))
+- *(maildir)* Mention other programs as cause of ignored rename - ([44f525f](https://github.com/schnedo/imapmaildir/commit/44f525f5894036de80c1f2a6ae1fb2a3220a1322) (by @schnedo))
+- *(maildir)* Explain missing state for non-empty maildir - ([8333964](https://github.com/schnedo/imapmaildir/commit/8333964f610ce33b892e5dd084f31510c54a6569) (by @schnedo))
+
+### Chore
+
+
+- *(deps)* Lock file maintenance - ([b43e278](https://github.com/schnedo/imapmaildir/commit/b43e27802752f39fede2cb254e8aaafd03aff697) (by @renovate[bot]))
+- *(deps)* Update rust crate rstest to v0.29.1 - ([bf775fa](https://github.com/schnedo/imapmaildir/commit/bf775faf1797957463d0bbca8916596bab52e205) (by @renovate[bot]))
+
+### Contributors
+
+* @renovate[bot]
+* @schnedo
+
 ## [0.5.2](https://github.com/schnedo/imapmaildir/compare/v0.5.1...v0.5.2)
 
 ### Bug Fixes
