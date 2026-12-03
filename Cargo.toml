@@ -11,7 +11,7 @@ categories = ["command-line-utilities", "email"]
 include = ["/src/**/*.rs", "/migrations/*", "/build.rs"]
 
 [dependencies]
-anstyle = "1.0.14"
+anstyle = "1.0.15"
 anyhow = "1.0.105"
 asynchronous-codec = "0.7.0"
 base64 = "0.23.1"
