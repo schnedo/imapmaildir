@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.4](https://github.com/schnedo/imapmaildir/compare/v0.5.3...v0.5.4)
+
+### Bug Fixes
+
+
+- *(deps)* Update rust crate anstyle to 1.0.15 - ([86cd8d8](https://github.com/schnedo/imapmaildir/commit/86cd8d8503eb00d696431df09121afd380ec3d6c) (by @renovate[bot]))
+- *(deps)* Update rust crate jiff to 1.1.0 - ([446790a](https://github.com/schnedo/imapmaildir/commit/446790a6a69d8b8a4a372be5d8f022c9cbf8c9e8) (by @renovate[bot]))
+
+### Chore
+
+
+- *(deps)* Lock file maintenance - ([0b3e79e](https://github.com/schnedo/imapmaildir/commit/0b3e79e988a7366ff13bdd703a57355af7f02c7a) (by @renovate[bot]))
+
+### Contributors
+
+* @renovate[bot]
+
 ## [0.5.3](https://github.com/schnedo/imapmaildir/compare/v0.5.2...v0.5.3)
 
 ### Features
