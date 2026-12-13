@@ -68,7 +68,7 @@ derivative = "=2.2.0"
 ring = "=0.17.14"
 rstest = "=0.29.1"
 tempfile = "=3.27.0"
-testcontainers = { version = "=0.28.0", features = ["blocking"] }
+testcontainers = { version = "=0.29.2", features = ["blocking"] }
 
 [profile.release]
 lto = "fat"
