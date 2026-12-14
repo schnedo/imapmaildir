@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.5](https://github.com/schnedo/imapmaildir/compare/v0.5.4...v0.5.5)
+
+### Bug Fixes
+
+
+- *(deps)* Update rust crate rusqlite to 0.44.0 - ([3a5f12a](https://github.com/schnedo/imapmaildir/commit/3a5f12abc025719b7c43da52823fbbbe68df2771) (by @renovate[bot]))
+- *(deps)* Update rust crate jiff to 1.1.1 - ([181894f](https://github.com/schnedo/imapmaildir/commit/181894f6c255e4a6745d19d102009593980d93c6) (by @renovate[bot]))
+- *(deps)* Update rust crate env_logger to 0.11.13 - ([05d1db0](https://github.com/schnedo/imapmaildir/commit/05d1db0063dd6d3027b1f4e4546abdb5aae5274c) (by @renovate[bot]))
+
+### Chore
+
+
+- *(deps)* Update rust crate testcontainers to v0.29.2 - ([fd80bec](https://github.com/schnedo/imapmaildir/commit/fd80bec2de6ce8807d3d413f99b06211e4f2e3d6) (by @renovate[bot]))
+
+### Contributors
+
+* @renovate[bot]
+
 ## [0.5.4](https://github.com/schnedo/imapmaildir/compare/v0.5.3...v0.5.4)
 
 ### Bug Fixes
