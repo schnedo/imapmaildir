@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.7](https://github.com/schnedo/imapmaildir/compare/v0.5.6...v0.5.7)
+
+### Bug Fixes
+
+
+- *(deps)* Update rust crate thiserror to 2.0.25 - ([c6162f8](https://github.com/schnedo/imapmaildir/commit/c6162f8ccd69d75f082ac76a66b3e5b9b351256a) (by @renovate[bot]))
+- *(deps)* Update rust crate crossfire to 3.1.24 - ([4e3557d](https://github.com/schnedo/imapmaildir/commit/4e3557ddf4071cd93c277ce4b51e9969984cdb4c) (by @renovate[bot]))
+- *(deps)* Update rust crate thiserror to 2.0.24 - ([646fbda](https://github.com/schnedo/imapmaildir/commit/646fbda5305193a75042550e5c52139bf0c2fc65) (by @renovate[bot]))
+- *(deps)* Update rust crate thiserror to 2.0.23 - ([5929100](https://github.com/schnedo/imapmaildir/commit/5929100760f56c2ddae779b42138ec171653c359) (by @renovate[bot]))
+- *(deps)* Update rust crate rustix to 1.1.7 - ([4dbb51e](https://github.com/schnedo/imapmaildir/commit/4dbb51e3aac0a28f5bd352437f6f3bc385d499a3) (by @renovate[bot]))
+
+### Contributors
+
+* @renovate[bot]
+
 ## [0.5.6](https://github.com/schnedo/imapmaildir/compare/v0.5.5...v0.5.6)
 
 ### Bug Fixes
